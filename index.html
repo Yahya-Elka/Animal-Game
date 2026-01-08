@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>Animal Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- home page  -->
+  <section id="home">
+    <h1>مرحبا بكم</h1>
+    <p> لنتعلم جميعا</p>
+    <button id="startBtn">إبدأ اللعب</button>
+
+    <div class="sound-control">
+      <label>
+        🔊 الصوت
+        <input type="checkbox" id="soundToggle" checked />
+      </label>
+    </div>
+  </section>
+
+  <!--  game page -->
+  <section id="game" class="hidden">
+
+    <!-- img -->
+    <div class="image-box">
+      <img id="animalImage" src="" alt="حيوان" />
+    </div>
+
+    <!-- les chois -->
+    <div class="choices">
+      <button class="choice">---</button>
+      <button class="choice">---</button>
+      <button class="choice">---</button>
+      <button class="choice">---</button>
+    </div>
+
+    <!-- resulta -->
+    <div class="feedback" id="feedback"></div>
+
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
